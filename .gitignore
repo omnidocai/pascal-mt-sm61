@@ -1,0 +1,11 @@
+*.bin
+*.gguf
+*.o
+*.cu
+*.ptx
+*.cubin
+*.log
+*.csv
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,5 @@
+# Runtime dependencies for server/pascal_mt_server.py
+# (Zero PyTorch required for serving! Only tokenizer + Python stdlib HTTP server)
+transformers>=4.46.0
+tokenizers>=0.20.0
+sentencepiece>=0.2.0
